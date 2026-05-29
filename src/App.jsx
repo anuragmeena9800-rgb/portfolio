@@ -18,15 +18,23 @@ function App() {
           <h1>Hi, I'm Anurag Meena</h1>
 
           <p>
-            I build modern, responsive, and high-performance websites
-            using React, JavaScript, and Vite. Passionate about
-            creating clean user experiences and solving real-world
-            problems with code.
+            Frontend Developer specializing in React, JavaScript,
+            HTML, CSS and Vite. I build modern, responsive and
+            user-friendly websites.
           </p>
 
           <div className="hero-buttons">
-            <button>View Projects</button>
-            <button>Contact Me</button>
+            <a
+              href="https://wa.me/918949210982"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <button>📱 Hire Me</button>
+            </a>
+
+            <a href="mailto:anuragmeena9800@gmail.com">
+              <button>📧 Email Me</button>
+            </a>
           </div>
         </div>
       </section>
@@ -35,11 +43,10 @@ function App() {
         <h2>About Me</h2>
 
         <p>
-          I am a Frontend Developer specializing in React,
-          JavaScript, HTML, and CSS. I enjoy building modern,
-          responsive, and user-friendly websites. My focus is on
-          clean design, fast performance, and delivering quality
-          work that helps businesses grow online.
+          I am a Frontend Developer passionate about creating modern,
+          responsive and high-performance websites. My focus is on
+          clean design, user experience and helping businesses grow
+          online through professional web solutions.
         </p>
 
         <h2>Skills</h2>
@@ -58,24 +65,45 @@ function App() {
         <div className="projects">
           <div className="card">
             <h3>Portfolio Website</h3>
-            <p>Modern portfolio built using React and Vite.</p>
+            <p>
+              Modern portfolio website built using React and Vite.
+            </p>
           </div>
 
           <div className="card">
             <h3>Gym Website</h3>
-            <p>Responsive fitness website with modern UI.</p>
+            <p>
+              Responsive fitness website with modern UI design.
+            </p>
           </div>
 
           <div className="card">
             <h3>AI Chat App</h3>
-            <p>Interactive chatbot interface inspired by ChatGPT.</p>
+            <p>
+              ChatGPT-inspired chatbot interface built with React.
+            </p>
           </div>
         </div>
 
         <h2>Contact Me</h2>
 
         <div className="contact">
-          <p>Email: anuragmeena9800@gmail.com</p>
+          <p>📧 Email: anuragmeena9800@gmail.com</p>
+          <p>📍 Rajasthan, India</p>
+
+          <br />
+
+          <a
+            href="https://wa.me/918949210982"
+            target="_blank"
+            rel="noreferrer"
+            className="contact-btn"
+          >
+            WhatsApp Me
+          </a>
+
+          <br />
+          <br />
 
           <a
             href="mailto:anuragmeena9800@gmail.com"
